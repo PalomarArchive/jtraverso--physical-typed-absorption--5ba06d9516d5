@@ -1,4 +1,5 @@
 name = "PhysicalTypedAbsorption"
+leanLibDir = "../../../../cdr-iii-shared-lean"
 version = "1.0.0"
 requiresModuleSystem = true
 defaultTargets = ["PaperIIIChallenge", "PaperIIISolution"]
